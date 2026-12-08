@@ -1,0 +1,130 @@
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mobile Shop - Bootstrap Grid</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<style>
+  body {
+    padding-top: 90px; /* adjust to navbar height */
+  }
+</style>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger p-3 fixed-top">
+<div class="container" > 
+<a class="navbar-brand" href="#"><h2>❤️SHAADI MATRIMONY</h2></a> 
+<!-- Toggle Button --> 
+<button class="navbar-toggler" type="button" 
+data-bs-toggle="collapse" data-bs
+target="#menu"> 
+<span class="navbar-toggler-icon"></span> 
+</button> 
+<!-- Collapsible Menu --> 
+<div class="collapse navbar-collapse" 
+id="menu"> 
+<ul class="navbar-nav ms-auto"> 
+<li class="nav-item"><a class="nav-link" 
+href="shaadi.html">Home</a></li> 
+<li class="nav-item"><a class="nav-link" 
+href="about.html">About</a></li> 
+<li class="nav-item"><a class="nav-link" 
+href="contact.html">Contact</a></li>
+<li class="nav-item"><a class="nav-link" 
+href="weddingservices.html">Service</a></li>
+<li class="nav-item"><a class="nav-link" 
+href="login.html">Login</a></li>
+
+
+
+ </ul> 
+</div> 
+</div> 
+</nav>
+
+
+
+
+<div class="container mt-4">
+ <h3>Registration Form</h3>
+<form name="frm" method=post action=registeruser.php  enctype="multipart/form-data">
+
+ <div class="mb-3">
+ <label>Full Name</label>
+ <input type="text"  name="nm1" class="form-control">
+ </div>
+ <div class="mb-3">
+ <label>Email</label>
+ <input type="email" name="nm2" class="form-control">
+ </div>
+ <div class="mb-3">
+ <label>Password</label>
+ <input type="password"  name="nm3" class="form-control">
+ </div>
+<div class="mb-3">
+ <label>Contact no</label>
+ <input type="text"  name="nm4" class="form-control">
+ </div>
+
+ <div class="mb-3">
+ <label>Gender</label><br>
+ <input type="radio" name="nm5" value="Male"> Male
+ <input type="radio" name="nm5" value="Female"> Female
+ </div>
+<div class="mb-3">
+ <label>Date Of Birth</label>
+ <input type="date"  name="nm6" class="form-control">
+ </div>
+
+<div class="mb-3">
+ <label>Address</label>
+ <input type="text" name="nm7" class="form-control">
+ </div>
+
+ <div class="mb-3">
+ <label>State</label>
+ <select class="form-select"  name="nm8">
+ <option>Jharkhand</option>
+ <option>Rajasthan</option>
+ <option>Assam</option>
+<option>Kerela</option>
+<option>Bihar</option>
+<option>Uttarkhand</option>
+<option>UttarPradesh</option>
+<option>Delhi</option>
+ <option>Maharashtra</option>
+ <option>Telangana</option>
+<option>Gujarat</option>
+<option>Haryana</option>
+<option>Punjab</option>
+<option>Sikkim</option>
+</select>
+ </div>
+
+ <div class="mb-3">
+ <label>City</label>
+ <select class="form-select" name="nm9">
+ <option>Ranchi</option>
+<option>Ramgarh</option>
+<option>Petarwar</option>
+<option>Delhi</option>
+ <option>Mumbai</option>
+<option>New Delhi</option>
+<option>Lucknow</option>
+<option>Hyderabad</option>
+<option>Jaipur</option>
+ <option>Ahmedabad</option>
+
+ </select>
+ </div>
+<input type="submit" value="submit" button class="btn btn-success">
+
+</form>
+</div>
+</body>
+</html>
+

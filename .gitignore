@@ -1,0 +1,32 @@
+
+# Private configuration files
+.env
+.env.*
+!.env.example
+
+# Database backups
+*.sql
+*.sql.zip
+
+# Log files
+*.log
+
+# VS Code settings
+.vscode/
+
+# Windows and Mac temporary files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+
+# Exclude all photos and images
+*.jpg
+*.jpeg
+*.png
+*.avif
+*.webp
+*.gif
+*.svg

@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bootstrap Navbar</title>
+<meta charset="UTF-8">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 24px;
+}
+.carousel-item img {
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    filter: brightness(90%);
+}
+.carousel-caption h1 {
+    font-size: 3rem;
+}
+.hero-text {
+    margin-top: 20px;
+}
+
+.card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.gallery-img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+iframe {
+    border-radius: 12px;
+}
+</style>
+
+<body>
+
+
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-danger navbar-dark">
+<div class="container">
+
+<a class="navbar-brand" href="userdetail.html">
+<h2>❤️ SHAADI MATRIMONY</h2>
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="shaadi.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+<li class="nav-item"><a class="nav-link" href="registeruser.html">Register</a></li>
+<li class="nav-item"><a class="nav-link" href="weddingservices.html">service</a></li>
+<li class="nav-item"><a class="nav-link" href="adminlogin.html">admin</a></li>
+
+
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+Search
+</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="search1.php">Search</a></li>
+<li><a class="dropdown-item" href="searchwithid.html">Search with profile id</a></li>
+</ul>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- CAROUSEL -->
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<!-- SLIDE 1 -->
+<div class="carousel-item active" data-bs-interval="3000">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486" class="d-block w-100">
+<div class="carousel-caption d-none d-md-block">
+<h1 class="text-light fw-bold">WELCOME TO SHAADI MATRIMONY ❤️</h1>
+<p class="fs-5">India’s Most Trusted Matrimony Platform</p>
+<a href="registeruser.html" class="btn btn-danger mt-3">Join Now 💍</a>
+</div>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="carousel-item" data-bs-interval="3000">
+<img src="orangeone.jpg" class="d-block w-100">
+<div class="carousel-caption d-none d-md-block">
+<h1 class="text-light"><b>Trust & Security</b></h1>
+<p><b>Safe and Secure communication between users</b></p>
+</div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="carousel-item" data-bs-interval="3000">
+<img src="ab.jpg" class="d-block w-100">
+<div class="carousel-caption d-none d-md-block">
+<h1 class="text-light"><b>Smart Matching</b></h1>
+<p><b>Advanced matching based on preferences and values</b></p>
+</div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="carousel-item" data-bs-interval="3000">
+<img src="ring1.jpg" class="d-block w-100">
+<div class="carousel-caption d-none d-md-block">
+<h1 class="text-light"><b>Support and Reliability</b></h1>
+<p><b>Helping to build lifetime relationships</b></p>
+</div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="carousel-item" data-bs-interval="3000">
+<img src="just2.png" class="d-block w-100">
+<div class="carousel-caption d-none d-md-block">
+<h1 class="text-light"><b>Indian Values</b></h1>
+<p><b>Respect traditions, culture, and family values</b></p>
+</div>
+</div>
+
+<!-- ✅ NEW SLIDE 6 -->
+<div class="carousel-item" data-bs-interval="3000">
+<img src="aa.png" class="d-block w-100">
+<div class="carousel-caption d-none d-md-block">
+<h1 class="text-light"><b>Find Your Perfect Match ❤️</b></h1>
+<p><b>Start your journey today with love and trust</b></p>
+</div>
+</div>
+
+</div>
+
+<!-- CONTROLS -->
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+<!-- TEXT -->
+<div class="container">
+<center>
+<h1 class="text-secondary"><b>Your Journey to a happy marriage starts here 💍</b></h1>
+</center>
+</div>
+
+
+<div class="container mt-5">
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="aa.png" class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <p class="card-text">Trusted profiles with 100% verification.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="b.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5 class="card-title">Smart Match</h5>
+          <p class="card-text">AI-based perfect partner matching.</p>
+          <a href="#" class="btn btn-danger">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="walkpose.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5 class="card-title">Secure</h5>
+          <p class="card-text">Privacy & security guaranteed.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="pose.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5 class="card-title">Support</h5>
+          <p class="card-text">24x7 customer support available.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container mt-5 text-center">
+  <h2 class="text-danger"><b>Why Choose Shaadi Matrimony? ❤️</b></h2>
+  <p class="mt-3">We help you find your perfect life partner with trust and technology.</p>
+
+  <div class="row mt-4">
+
+    <div class="col-md-4">
+      <h5>✔ Verified Profiles</h5>
+      <p>All users are verified to ensure genuine connections.</p>
+    </div>
+
+    <div class="col-md-4">
+      <h5>✔ Advanced Search</h5>
+      <p>Find matches based on religion, caste, profession, and more.</p>
+    </div>
+
+    <div class="col-md-4">
+      <h5>✔ Secure Chat</h5>
+      <p>Private and safe communication system.</p>
+    </div>
+
+    <div class="col-md-4 mt-3">
+      <h5>✔ Easy to Use</h5>
+      <p>Simple interface for quick matchmaking.</p>
+    </div>
+
+    <div class="col-md-4 mt-3">
+      <h5>✔ Trusted Platform</h5>
+      <p>Thousands of successful marriages.</p>
+    </div>
+
+    <div class="col-md-4 mt-3">
+      <h5>✔ 24/7 Support</h5>
+      <p>We are always here to help you.</p>
+    </div>
+
+  </div>
+</div>
+
+
+<!--Profile card section-->
+<div class="container mt-5">
+  <h2 class="text-center text-danger mb-4"><b>Featured Profiles ❤️</b></h2>
+
+  <div class="row g-4">
+
+    <!-- PROFILE CARD 1 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card shadow h-100">
+        <img src="sandhya.jpg" 
+             class="card-img-top" 
+             style="height:250px; object-fit:cover;">
+
+        <div class="card-body text-center">
+          <h5 class="card-title">Priya Sharma</h5>
+          <p>Age: 25 | Delhi</p>
+          <p>Engineer</p>
+         <a href="message.php" class="btn btn-danger w-100 mb-2">❤️ Send Interest</a>
+       <a href="chat2.php" class="btn btn-success w-100">💬 Chat</a>       
+ </div>
+      </div>
+    </div>
+
+    <!-- PROFILE CARD 2 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card shadow h-100">
+        <img src="rahul.avif" 
+             class="card-img-top" 
+             style="height:250px; object-fit:cover;">
+
+        <div class="card-body text-center">
+          <h5 class="card-title">Rahul Verma</h5>
+          <p>Age: 28 | Mumbai</p>
+          <p>Software Developer</p>
+
+     <a href="message.php" class="btn btn-danger w-100 mb-2">❤️ Send Interest</a>
+      <a href="chat2.php" class="btn btn-success w-100">💬 Chat</a>          
+        </div>
+      </div>
+    </div>
+
+    <!-- PROFILE CARD 3 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card shadow h-100">
+        <img src="sandhyarani.jpg" 
+             class="card-img-top" 
+             style="height:250px; object-fit:cover;">
+
+        <div class="card-body text-center">
+          <h5 class="card-title">Anya Singh</h5>
+          <p>Age: 24 | Patna</p>
+          <p>Teacher</p>
+
+<a href="message.php" class="btn btn-danger w-100 mb-2">❤️ Send Interest</a>
+<a href="chat2.php" class="btn btn-success w-100">💬 Chat</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROFILE CARD 4 -->
+    <div class="col-md-4 col-lg-3">
+      <div class="card shadow h-100">
+        <img src="amit.jpg" 
+             class="card-img-top" 
+             style="height:250px; object-fit:cover;">
+
+        <div class="card-body text-center">
+          <h5 class="card-title">Amit Kumar</h5>
+          <p>Age: 30 | Bangalore</p>
+          <p>Businessman</p>
+     
+       <a href="message.php" class="btn btn-danger w-100 mb-2">❤️ Send Interest</a>
+<a href="chat2.php" class="btn btn-success w-100">💬 Chat</a>      
+
+           </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container mt-5">
+  <h2 class="text-center text-danger mb-4"><b>Successful Marriages ❤️</b></h2>
+
+  <div class="row g-4">
+
+    <!-- CARD 1 -->
+    <div class="col-md-4">
+      <div class="card shadow h-100 text-center">
+        <img src="riyaarjun.png" 
+             class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5>Riya & Arjun</h5>
+          <p>Met through our platform and happily married in 2023 💍</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="col-md-4">
+      <div class="card shadow h-100 text-center">
+        <img src="pujarahul.jpg" 
+             class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5>Pooja & Rahul</h5>
+          <p>Found perfect compatibility and started a beautiful journey ❤️</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="col-md-4">
+      <div class="card shadow h-100 text-center">
+        <img src="snehakaran.jpg" 
+             class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5>Sneha & Karan</h5>
+          <p>Connected instantly and built a strong relationship 🤝</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="col-md-4">
+      <div class="card shadow h-100 text-center">
+        <img src="anikavikram.jpeg" 
+             class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5>Anita & Vikram</h5>
+          <p>A perfect match made with trust and understanding 💕</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="col-md-4">
+      <div class="card shadow h-100 text-center">
+        <img src="neharaj.jpg" 
+             class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5>Neha & Raj</h5>
+          <p>From profiles to wedding bells 🔔 a beautiful love story</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ✅ NEW CARD 6 -->
+    <div class="col-md-4">
+      <div class="card shadow h-100 text-center">
+        <img src="kavitaaman.jpg" 
+             class="card-img-top" style="height:200px; object-fit:cover;">
+        <div class="card-body">
+          <h5>Kavita & Aman</h5>
+          <p>Matched perfectly and now living a happy married life 😊</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- VIEW MORE BUTTON -->
+  <div class="text-center mt-4">
+    <a href="successstories.html" class="btn btn-danger btn-lg">
+      View More ❤️
+    </a>
+  </div>
+
+<div class="container mt-5">
+  <h2 class="text-center text-danger mb-4"><b>Wedding Moments Gallery 📸</b></h2>
+
+  <div class="row g-3">
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92" class="img-fluid gallery-img">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff" class="img-fluid gallery-img">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866" class="img-fluid gallery-img">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552" class="img-fluid gallery-img">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf" class="img-fluid gallery-img">
+    </div>
+
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1603574670812-d24560880210" class="img-fluid gallery-img">
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="container mt-5">
+  <h3 class="text-danger mb-3"><b>🪔 Hindu Wedding</b></h3>
+
+  <div class="row g-3">
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1603574670812-d24560880210" class="img-fluid gallery-img">
+    </div>
+  </div>
+</div>
+
+
+<div class="container mt-5">
+  <h3 class="text-warning mb-3"><b>👑 Rajasthani Wedding</b></h3>
+
+  <div class="row g-3">
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1594736797933-d0c8b9a48d8d" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1623091410901-00e2d268901f" class="img-fluid gallery-img">
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container mt-5">
+  <h3 class="text-success mb-3"><b>💃 Punjabi Wedding</b></h3>
+
+  <div class="row g-3">
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1590080875515-8f3a8dc5735e" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1594736797933-d0c8b9a48d8d" class="img-fluid gallery-img">
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container mt-5">
+  <h3 class="text-primary mb-3"><b>🌸 South Indian Wedding</b></h3>
+
+  <div class="row g-3">
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1623091410901-00e2d268901f" class="img-fluid gallery-img">
+    </div>
+    <div class="col-md-4">
+      <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf" class="img-fluid gallery-img">
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container mt-5">
+  <h2 class="text-center text-danger mb-4"><b>Shaadi.com Success Stories Video 🎥</b></h2>
+
+  <div class="row g-4">
+
+    <!-- YOUR VIDEO -->
+    <div class="col-md-4">
+      <div class="card shadow">
+     <iframe width="100%" height="200"
+src="https://www.youtube.com/embed/ysz5S6PUM-U"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen></iframe>        <div class="card-body text-center">
+          <h5>Real Shaadi Story ❤️</h5>
+          <p>Watch how beautiful relationships begin</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADD MORE VIDEOS SAME STYLE -->
+    <div class="col-md-4">
+      <div class="card shadow">
+        <iframe width="100%" height="200"
+        src="https://www.youtube.com/embed/ysz5S6PUM-U"
+        frameborder="0"
+        allowfullscreen></iframe>
+
+        <div class="card-body text-center">
+          <h5>Trusted Platform 💕</h5>
+          <p>Millions of happy marriages</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow">
+        <iframe width="100%" height="200"
+        src="https://www.youtube.com/embed/tgbNymZ7vqY"
+        frameborder="0"
+        allowfullscreen></iframe>
+
+        <div class="card-body text-center">
+          <h5>Start Your Journey 💍</h5>
+          <p>Your perfect match awaits</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="footer text-center">
+    <div class="container">
+        <h5>❤️ Shaadi Matrimony</h5>
+        <p>Find your perfect life partner with trust & love</p>
+        <p>© 2026 All Rights Reserved</p>
+    </div>
+</div>
+
+
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
